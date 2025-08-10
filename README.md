@@ -4,7 +4,6 @@
     <tr>
       <td style="border: none;">
         <img height="200em" src="https://github-readme-stats.vercel.app/api?username=aquilesascar&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats"/>
-        [![GitHub stats](https://github-readme-stats.vercel.app/api/top-langs?username=aquilesascar&hide=makefile,scss,stylus,blade,jupyter%20notebook,css,shell,batchfile,dockerfile,typescript&theme=algolia&show_icons=true)](https://github.com/aquilesascar)
       </td>
     </tr>
   </table>
