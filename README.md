@@ -1,72 +1,34 @@
-# 👋 Welcome to My GitHub!
-<div align="center">
-  <table>
-    <tr>
-      <td style="border: none;">
-        <img height="200em" src="https://github-readme-stats.vercel.app/api?username=aquilesascar&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats"/>
-      </td>
-    </tr>
-  </table>
-</div>
+# Hi, I'm Aquiles Ascar
 
+Data Science and Artificial Intelligence student at **Ibmec** (Rio de Janeiro, Brazil), with a technical diploma in Information Technology from **IFMG**.
+My foundation is software development: I build REST APIs in Java with Spring Boot and SQL, and full-stack web applications with Node.js, TypeScript and PHP.
 
-## 👀 About Me
-Hey! I'm a **Systems Information student** passionate about technology and exploring the endless possibilities it brings.  
-Currently, I'm honing my skills in programming, data analysis, and software development.  
-I'm eager to collaborate on projects, learn new technologies, and grow in this dynamic field.
+I'm looking for internships in **Data, AI or Software Development** (on-site, hybrid or remote).
 
-## 🛠️ Technologies & Tools
-- **Languages:** Java, JavaScript, HTML/CSS, PHP, SQL
-- **Database Management:** MySQL, PostgreSQL  
-- **Version Control:** Git & GitHub  
-- **Currently Learning:** Advanced Java
- 
-[![Java Badge](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)]()  [![JavaScript Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)]()  [![HTML Badge](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()  [![CSS Badge](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)]()  
-[![PHP Badge](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)]()  [![SQL Badge](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)]()  [![MySQL Badge](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)]()  [![PostgreSQL Badge](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)]()  
-[![Git Badge](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)]()  [![GitHub Badge](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)]()  
+## Featured projects
 
-## 📘 What You'll Find Here
-- Academic projects  
-- Personal experiments  
-- Collaborative work  
-- Notes and guides  
+| Project | What it is | Stack |
+|---|---|---|
+| [Sistema de Gestão Escolar](https://github.com/aquilesascar/Projeto-Spring) | REST API with full CRUD for courses and students, plus a frontend that consumes it | Java 17, Spring Boot, Spring Data JPA, H2, HTML/CSS/JS |
+| [Simulador de Terminal Linux](https://github.com/aquilesascar/Simulador-de-Terminal) | Shell and file system simulator (ls, cd, mkdir, permissions, compression, search) | Java, OOP, Operating Systems concepts |
+| [Taverna do Dragão](https://github.com/aquilesascar/AplicacaoWebRPG) | Guild management web app with CRUD for adventurers and quests, refactored to MVC | PHP, Laravel |
+| [ONG Recanto dos Animais](https://github.com/aquilesascar/Extensao-ONG-Recanto) | Full-stack system for an animal shelter (university outreach project, team work) | Node.js, Express, TypeScript, Bootstrap |
 
-## 🌱 Goals
-- Deepen my knowledge in **Data Science** and **Software Development**  
-- Work on impactful, open-source projects  
-- Connect with like-minded individuals in the tech community  
+## Tech stack
 
-## 🤝 Connect With Me!
-[![Instagram Badge](https://img.shields.io/badge/Instagram-ff1493?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aquilesascar)    [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aquilesascar)  [![GitHub Badge](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aquilesascar)  [![Gmail Badge](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ascaraquiles@gmail.com)  
+**Languages:** Java, TypeScript, JavaScript, PHP, SQL, HTML/CSS
+**Frameworks and tools:** Spring Boot, Laravel, Node.js, Express, React (basic), Docker (basic), Git
+**Databases:** MySQL, PostgreSQL, H2
 
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)]() [![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)]() [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)]() [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)]() [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)]() [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)]()
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)]() [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)]() [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)]() [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)]()
 
-- **Email:** ascaraquiles@gmail.com
-- **LinkedIn:** [Aquiles Ascar](https://linkedin.com/in/aquilesascar)  
+## Beyond code
 
-Feel free to explore my repositories, and don't hesitate to reach out for collaborations or discussions. Let's build something great together! 🚀
+- Taught Design and Social Technology to at least 30 students in a cooperative education program.
+- Undergraduate research fellow (Fapemig) on the history of vocational education in Brazil.
+- Fluent in English (C2).
 
+## Contact
 
-
-
-
-
-
-  
-<!--## Hi there 👋
-
-**aquilesascar/aquilesascar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aquilesascar) [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ascaraquiles@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aquilesascar)
